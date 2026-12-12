@@ -1,0 +1,91 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600" role="img" aria-labelledby="t">
+  <title id="t">激光雕刻：激光头在木板上雕刻社团徽标的图案</title>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#182a1e"/>
+      <stop offset="1" stop-color="#0c1410"/>
+    </linearGradient>
+    <linearGradient id="beam" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffd27a"/>
+      <stop offset=".55" stop-color="#ff8a3d"/>
+      <stop offset="1" stop-color="#ff4a2f"/>
+    </linearGradient>
+    <linearGradient id="woodTop" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#cf9b58"/>
+      <stop offset="1" stop-color="#b07f43"/>
+    </linearGradient>
+    <radialGradient id="glow" cx=".5" cy=".5" r=".5">
+      <stop offset="0" stop-color="#ffb347" stop-opacity=".95"/>
+      <stop offset=".45" stop-color="#ff7a2f" stop-opacity=".45"/>
+      <stop offset="1" stop-color="#ff5a24" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="floor" cx=".5" cy=".5" r=".5">
+      <stop offset="0" stop-color="#000" stop-opacity=".55"/>
+      <stop offset="1" stop-color="#000" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="soft" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="9"/>
+    </filter>
+  </defs>
+
+  <rect width="800" height="600" fill="url(#bg)"/>
+
+  <g stroke="#7ed957" stroke-opacity=".07" stroke-width="1">
+    <path d="M120 0V600M240 0V600M360 0V600M480 0V600M600 0V600M720 0V600"/>
+    <path d="M0 120H800M0 240H800M0 360H800M0 480H800"/>
+  </g>
+
+  <g stroke="#7ed957" stroke-opacity=".35" stroke-width="2" fill="none">
+    <path d="M40 74V44h30M730 44h30v30M760 526v30h-30M70 556H40v-30"/>
+  </g>
+
+  <ellipse cx="400" cy="470" rx="300" ry="70" fill="url(#floor)"/>
+
+  <!-- gantry rail -->
+  <rect x="52" y="116" width="696" height="9" rx="4" fill="#2e3d33"/>
+  <rect x="52" y="116" width="696" height="4" rx="2" fill="#465a4a"/>
+  <rect x="44" y="106" width="22" height="30" rx="4" fill="#3a4a3f"/>
+  <rect x="734" y="106" width="22" height="30" rx="4" fill="#3a4a3f"/>
+  <rect x="366" y="98" width="68" height="18" rx="4" fill="#43584a"/>
+
+  <!-- laser carriage -->
+  <rect x="352" y="126" width="96" height="66" rx="7" fill="#28372d" stroke="#4c6152" stroke-width="2"/>
+  <rect x="366" y="140" width="68" height="5" rx="2.5" fill="#7ed957"/>
+  <rect x="366" y="151" width="44" height="5" rx="2.5" fill="#7ed957" opacity=".55"/>
+  <circle cx="400" cy="176" r="6" fill="#f6d66b"/>
+  <path d="M372 192h56l-8 12h-40z" fill="#33453a"/>
+
+  <!-- beam -->
+  <rect x="394" y="198" width="12" height="118" fill="#ff7a2f" opacity=".22" filter="url(#soft)"/>
+  <rect x="397" y="198" width="6" height="118" fill="url(#beam)"/>
+  <rect x="347" y="252" width="34" height="26" rx="13" fill="#ffffff" opacity=".07"/>
+  <rect x="419" y="272" width="40" height="30" rx="15" fill="#ffffff" opacity=".05"/>
+
+  <!-- plywood board -->
+  <polygon points="150,316 650,316 650,336 150,336" fill="#d8a763"/>
+  <polygon points="150,336 650,336 650,396 150,396" fill="url(#woodTop)"/>
+  <polygon points="150,396 650,396 626,414 126,414" fill="#96693a"/>
+  <polygon points="150,316 126,334 126,414 150,396" fill="#a97a45"/>
+  <g stroke="#8a5f31" stroke-opacity=".5" stroke-width="1.5">
+    <path d="M180 352h440M190 372h420"/>
+  </g>
+
+  <!-- engraved emblem, mid-cut -->
+  <g fill="none" stroke="#5b3a1c" stroke-width="5" stroke-linecap="round">
+    <circle cx="400" cy="356" r="46"/>
+    <path d="M400 310l40 70h-80z"/>
+  </g>
+  <path d="M400 310a46 46 0 0 1 40 70" fill="none" stroke="#ff8a3d" stroke-width="5" stroke-linecap="round"/>
+
+  <!-- impact point -->
+  <circle cx="400" cy="316" r="46" fill="url(#glow)" opacity=".55"/>
+  <circle cx="400" cy="316" r="18" fill="url(#glow)"/>
+  <circle cx="400" cy="316" r="3.4" fill="#fff3d0"/>
+  <g fill="#ffcf7a">
+    <circle cx="374" cy="304" r="2.2" opacity=".9"/>
+    <circle cx="424" cy="298" r="1.8" opacity=".8"/>
+    <circle cx="412" cy="326" r="2" opacity=".7"/>
+    <circle cx="383" cy="330" r="1.6" opacity=".6"/>
+  </g>
+  <ellipse cx="400" cy="252" rx="26" ry="13" fill="#ffffff" opacity=".05"/>
+</svg>
